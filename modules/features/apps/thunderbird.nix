@@ -17,4 +17,11 @@
         };
       };
     };
+
+  flake.modules.homeManager.thunderbird-online = {
+    programs.thunderbird.profiles.default.settings = {
+      "mail.server.default.autosync_offline_stores" = false;
+      "mail.server.default.offline_download" = false;
+    };
+  };
 }

@@ -8,6 +8,7 @@ in
     imports = [ n.laptop-system ];
     home-manager.users.ergoash.imports = [
       h.laptop-tools
+      h.thunderbird-online
       h.hyprland-laptop
       h.waybar-laptop
       h.idle-laptop
