@@ -34,6 +34,10 @@
               "https://addons.mozilla.org/firefox/downloads/latest/tridactyl-vim/latest.xpi"
               "https://addons.mozilla.org/firefox/downloads/latest/return-youtube-dislikes/latest.xpi"
               "https://addons.mozilla.org/firefox/downloads/latest/sponsorblock/latest.xpi"
+              "https://addons.mozilla.org/firefox/downloads/latest/hide-youtube-shorts/latest.xpi"
+              "https://addons.mozilla.org/firefox/downloads/latest/youtube-recommended-videos/latest.xpi"
+              "https://addons.mozilla.org/firefox/downloads/latest/enhancer-for-youtube/latest.xpi"
+              "https://addons.mozilla.org/firefox/downloads/latest/youtube-subscription-list-view/latest.xpi"
               "https://addons.mozilla.org/firefox/downloads/latest/besttimetracker/latest.xpi"
               "https://www.zotero.org/download/connector/dl?browser=firefox"
             ];
