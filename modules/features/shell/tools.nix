@@ -55,9 +55,6 @@
         nodejs_22
         pnpm
         python3Packages.pip
-
-        code-cursor
-        cursor-cli
       ];
 
     };
