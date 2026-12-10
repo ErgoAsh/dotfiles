@@ -6,11 +6,11 @@ let
     with pkgs;
     stdenv.mkDerivation rec {
       pname = "chatgpt";
-      version = "26.1103.60933";
+      version = "26.1117.41037";
 
       src = fetchurl {
         url = "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_${version}_amd64.deb";
-        hash = "sha256-B0bpuldRgvXb4yYXuCpkXrk61XyliOWpNYaVprZa7nE=";
+        hash = "sha256-gw4lG2ykrUX+aQQSenkOjwD3wm7UyAOUc/cyPHxOJpI=";
       };
 
       nativeBuildInputs = [
@@ -78,16 +78,16 @@ let
         data = path.read_bytes()
         replacements = [
             (
-                b'"linux"===process.platform&&!1!==r.recursive?CA(r,{ignoredPaths:[]}):t.startFileWatch(r)',
-                b'"win32"===process.platform&&!1!==r.recursive?CA(r,{ignoredPaths:[]}):t.startFileWatch(r)',
+                b'"linux"===process.platform&&!1!==r.recursive?FS(r,{ignoredPaths:[]}):t.startFileWatch(r)',
+                b'"win32"===process.platform&&!1!==r.recursive?FS(r,{ignoredPaths:[]}):t.startFileWatch(r)',
             ),
             (
-                b'if("linux"===process.platform)return CA(r,{ignoredPaths:[cz().join(r.path,".git"),...n]});',
-                b'if("win32"===process.platform)return CA(r,{ignoredPaths:[cz().join(r.path,".git"),...n]});',
+                b'if("linux"===process.platform)return FS(r,{ignoredPaths:[_F().join(r.path,".git"),...n]});',
+                b'if("win32"===process.platform)return FS(r,{ignoredPaths:[_F().join(r.path,".git"),...n]});',
             ),
             (
-                b'"linux"===process.platform?async function(e,t){return new Kx(await Promise.resolve().then(r.t.bind(r,16242,23)),e,t).start()}(t,{ignoredPaths:lM.map(e=>ee().join(i,e))}):new ed._2M().startFileWatch(t)',
-                b'"win32"===process.platform?async function(e,t){return new Kx(await Promise.resolve().then(r.t.bind(r,16242,23)),e,t).start()}(t,{ignoredPaths:lM.map(e=>ee().join(i,e))}):new ed._2M().startFileWatch(t)',
+                b'"linux"===process.platform?async function(e,t){return new eki(await Promise.resolve().then(r.t.bind(r,16242,23)),e,t).start()}(t,{ignoredPaths:dT.map(e=>tp().join(i,e))}):new tI._2M().startFileWatch(t)',
+                b'"win32"===process.platform?async function(e,t){return new eki(await Promise.resolve().then(r.t.bind(r,16242,23)),e,t).start()}(t,{ignoredPaths:dT.map(e=>tp().join(i,e))}):new tI._2M().startFileWatch(t)',
             ),
         ]
 
