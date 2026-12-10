@@ -14,6 +14,7 @@
         ggspatial
         prettymapr
         pracma
+        gsignal
         foreach
         future
         doParallel
